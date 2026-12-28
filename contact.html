@@ -1,184 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" data-base="">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0d0d0d">
-<title>Contact Sales — Monk Food</title>
-<meta name="description" content="Book a free consultation with Monk Food. We map out the right systems, digital presence and payments for your restaurant, takeaway or bar — and stay with you for the long term.">
+<meta name="theme-color" content="#ffb91a">
+<title>Book a demo | Monk Food</title>
+<meta name="description" content="Book a Monk Food demo and see EPOS, kiosk, kitchen display and online ordering running with your own menu.">
+<link rel="canonical" href="https://monkfood.co.uk/contact">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monk Food">
+<meta property="og:title" content="Book a demo | Monk Food">
+<meta property="og:description" content="Book a Monk Food demo and see EPOS, kiosk, kitchen display and online ordering running with your own menu.">
+<meta property="og:url" content="https://monkfood.co.uk/contact">
+<meta property="og:image" content="https://monkfood.co.uk/assets/img/web/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=16">
+<link rel="preload" href="assets/fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://monkfood.co.uk/"},{"@type":"ListItem","position":2,"name":"Book a demo","item":"https://monkfood.co.uk/contact"}]}</script>
 </head>
-<body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a href="./" class="brand"><img src="assets/logo.png" alt="Monk Food logo"> Monk Food</a>
-    <ul class="nav-links">
-      <li><a href="./">Home</a></li>
-      <li class="has-dropdown"><span tabindex="0">Products <span class="caret">▾</span></span>
-        <ul class="dropdown">
-          <li><a href="online-ordering">Online Ordering</a></li>
-          <li><a href="epos-solutions">EPOS Solutions</a></li>
-          <li><a href="qr-code-ordering">QR Code Ordering</a></li>
-        </ul>
-      </li>
-      <li><a href="about">About</a></li>
-      <li><a href="blog/">Blog</a></li>
-      <li><a href="contact" class="active">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact" class="btn btn-ghost">Contact Sales</a>
-      <a href="contact" class="btn btn-primary">Book a Demo</a>
-    </div>
-    <button class="menu-btn" aria-label="Menu">☰</button>
-  </div>
-</header>
-
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">Book a free consultation</span>
-    <h1>Let's map out what your business needs</h1>
-    <p class="lead">Every venue is different, so we start by understanding yours. Tell us how you trade and our team will come back with the right roadmap across systems, digital and payments, a tailored quote, and a plan to bring you more sales — with us alongside you for the long term.</p>
-  </div>
-</section>
-
-<section style="padding-top:56px">
-  <div class="container contact-grid">
-    <!-- Info -->
-    <div>
-      <h2 style="font-size:1.6rem;margin-bottom:24px">Talk to our team</h2>
-      <div class="info-item">
-        <div class="ico">✉️</div>
-        <div><h3>Email us</h3><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a></div>
-      </div>
-      <div class="info-item">
-        <div class="ico">📞</div>
-        <div><h3>Call us</h3><a href="tel:07767935049">07767 935049</a></div>
-      </div>
-      <div class="info-item">
-        <div class="ico">📍</div>
-        <div><h3>Visit us</h3><address style="font-style:normal;color:var(--muted);font-size:.96rem;line-height:1.6">Office 9500ee, 3 Fitzroy Place,<br>Area 1/1 Fitzroy Place, Sauchiehall Street,<br>Glasgow, Scotland, G3 7RH</address></div>
-      </div>
-      <div class="info-item">
-        <div class="ico">💬</div>
-        <div><h3>Book a demo</h3><p>See the platform in action with a live walkthrough tailored to your menu.</p></div>
-      </div>
-      <div class="info-item">
-        <div class="ico">🕑</div>
-        <div><h3>Support hours</h3><p>24/7 for live customers. Sales enquiries answered within one business day.</p></div>
-      </div>
-      <div class="info-item">
-        <div class="ico">🏪</div>
-        <div><h3>Who we help</h3><p>Restaurants, takeaways and bars of every size — from single sites to groups.</p></div>
-      </div>
-      <div class="card section-cream" style="background:var(--cream-2);border:0;margin-top:10px">
-        <h3 style="margin-bottom:8px">What happens next?</h3>
-        <p style="color:var(--muted);font-size:.95rem">We review your details, recommend the right products, and set up a quick call to build your menu and get you live.</p>
-      </div>
-    </div>
-
-    <!-- Form -->
-    <form class="card" id="contactForm">
-      <div class="form-success">✅ Thanks! Your message has been received — our team will be in touch shortly.</div>
-      <div class="form-error">⚠️ Something went wrong sending your message. Please email us at monkfoodanalystic@gmail.com.</div>
-      <div class="row2">
-        <div class="field">
-          <label for="name">Full name</label>
-          <input type="text" id="name" name="name" placeholder="Jane Smith" required>
-        </div>
-        <div class="field">
-          <label for="business">Business name</label>
-          <input type="text" id="business" name="business" placeholder="Bella Cucina" required>
-        </div>
-      </div>
-      <div class="row2">
-        <div class="field">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="you@example.com" required>
-        </div>
-        <div class="field">
-          <label for="phone">Phone</label>
-          <input type="tel" id="phone" name="phone" placeholder="07123 456789">
-        </div>
-      </div>
-      <div class="row2">
-        <div class="field">
-          <label for="type">Business type</label>
-          <select id="type" name="type">
-            <option>Restaurant</option>
-            <option>Takeaway</option>
-            <option>Bar</option>
-            <option>Café</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="interest">Interested in</label>
-          <select id="interest" name="interest">
-            <option>Online Ordering</option>
-            <option>EPOS Solutions</option>
-            <option>QR Code Ordering</option>
-            <option>The full platform</option>
-            <option>Not sure yet</option>
-          </select>
-        </div>
-      </div>
-      <div class="field">
-        <label for="message">How can we help?</label>
-        <textarea id="message" name="message" placeholder="Tell us about your venue, number of sites, and what you'd like to achieve..."></textarea>
-      </div>
-      <div class="field" style="display:flex;gap:10px;align-items:flex-start;margin-bottom:16px">
-        <input type="checkbox" id="consent" name="consent" required style="width:auto;flex:0 0 auto;margin-top:4px">
-        <label for="consent" style="font-weight:400;font-size:.9rem;margin:0;color:var(--muted)">I agree to Monk Food storing my details and contacting me about my enquiry, in line with the <a href="privacy" style="text-decoration:underline;color:var(--black)">Privacy Policy</a>.</label>
-      </div>
-      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Contact Sales →</button>
-      <p class="form-note">We'll only use your details to respond to this enquiry. See our <a href="privacy" style="text-decoration:underline">Privacy Policy</a>.</p>
-    </form>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <a href="./" class="brand"><img src="assets/logo.png" alt="Monk Food logo"> Monk Food</a>
-      <p class="about">Your long-term hospitality tech partner — ordering, EPOS, payments and the marketing to bring you sales. For restaurants, takeaways and bars.</p>
-    </div>
-    <div>
-      <h4>Product</h4>
-      <ul>
-        <li><a href="online-ordering">Online Ordering</a></li>
-        <li><a href="epos-solutions">EPOS Solutions</a></li>
-        <li><a href="qr-code-ordering">QR Code Ordering</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Company</h4>
-      <ul>
-        <li><a href="about">About Us</a></li>
-        <li><a href="blog/">Blog</a></li>
-        <li><a href="contact">Contact</a></li>
-        <li><a href="contact">Book a Demo</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Get in touch</h4>
-      <ul>
-        <li><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a></li>
-        <li><a href="tel:07767935049">📞 07767 935049</a></li><li><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener" class="social-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg> @monk_food_</a></li>
-        <li style="line-height:1.5">📍 Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, Scotland, G3 7RH</li>
-        <li><a href="contact">Request a callback</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="container footer-bottom">
-    <span>© 2026 Monk Food. All rights reserved. · <a href="privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></span>
-    <span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">JP Nadar LTD</a></span>
-  </div>
-</footer>
-
-<script src="assets/main.js?v=3"></script>
+<body data-page="demo">
+<header id="hd" class="plain"><div class="wrap bar">
+ <a class="logo" href="./" aria-label="Monk Food home">MONK<span>FOOD</span></a>
+ <nav id="nav" aria-label="Main"><div class="dd" id="dd"><button id="ddb" aria-expanded="false" aria-controls="ddm">Products</button><div class="ddm" id="ddm"><a href="epos-solutions">EPOS</a><a href="kiosk">Kiosk</a><a href="kitchen-display">Kitchen display</a><a href="online-ordering">Online ordering</a><a href="qr-code-ordering">QR ordering</a></div></div><a href="dashboard">Dashboard</a><a href="integrations">Integrations</a><a href="pricing">Pricing</a><a href="how-we-work">How we work</a></nav>
+ <a class="btn k" href="contact">Book a demo</a>
+ <button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</div></header>
+<main id="top">
+<section class="sun first full"><div class="wrap two flip">
+ <div><h1>See it running on your menu</h1><p class="lede">Tell us a little about your venue. We’ll show you the parts that fit, with your own dishes on screen.</p><p class="tel"><a href="tel:07767935049">07767 935049</a><br><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a></p><address class="addr">Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, G3 7RH</address></div>
+ <form class="form" id="contactForm">
+ <div class="duo"><label>Your name<input name="name" required autocomplete="name"></label><label>Venue name<input name="business" required autocomplete="organization"></label></div>
+ <div class="duo"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Phone number<input name="phone" type="tel" autocomplete="tel"></label></div>
+ <label>Type of venue<select name="type"><option>Restaurant</option><option>Takeaway</option><option>Café</option><option>Bar</option><option>Quick service</option><option>Other</option></select></label>
+ <fieldset><legend>What are you interested in?</legend><div class="chk"><label><input type="checkbox" name="interest" value="EPOS">EPOS</label><label><input type="checkbox" name="interest" value="Kiosk">Kiosk</label><label><input type="checkbox" name="interest" value="Kitchen display">Kitchen display</label><label><input type="checkbox" name="interest" value="Online ordering">Online ordering</label><label><input type="checkbox" name="interest" value="QR ordering">QR ordering</label><label><input type="checkbox" name="interest" value="Dashboard">Dashboard</label></div></fieldset>
+ <label>Anything else we should know?<textarea name="message" placeholder="Number of sites, the till you use now, what you’d like to change"></textarea></label>
+ <label class="agree"><input type="checkbox" name="consent" required><span>I agree to Monk Food storing my details and contacting me about my enquiry, in line with the <a href="privacy">privacy policy</a>.</span></label>
+ <button class="btn k" id="send">Request a demo</button>
+ <p class="msg good" id="good" role="status">Thanks, we’ve got your details. We’ll be in touch soon.</p>
+ <p class="msg bad" id="bad" role="alert">That didn’t send. Please call 07767 935049 or email monkfoodanalystic@gmail.com.</p>
+</form>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="logo" href="./">MONK<span>FOOD</span></a></div><div><a href="epos-solutions">EPOS</a><a href="kiosk">Kiosk</a><a href="kitchen-display">Kitchen display</a><a href="online-ordering">Online ordering</a><a href="qr-code-ordering">QR ordering</a></div><div><a href="dashboard">Dashboard</a><a href="integrations">Integrations</a><a href="pricing">Pricing</a><a href="how-we-work">How we work</a><a href="blog/">Blog</a><a href="contact">Book a demo</a></div><div><a href="tel:07767935049">07767 935049</a><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener">Instagram @monk_food_</a><span>Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, G3 7RH</span><a href="privacy">Privacy policy</a><span>© 2026 Monk Food</span><span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="text-decoration:underline">JP Nadar LTD</a></span></div></div></footer>
+<script src="assets/site.js?v=1"></script>
 </body>
 </html>

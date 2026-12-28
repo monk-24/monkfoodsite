@@ -303,8 +303,8 @@
     };
     var coverBlock=d.coverRel?'<div class="post-cover"><img src="'+escAttr(d.coverRel)+'" alt="'+escAttr(d.title)+'"></div>':'';
     var tagChip=(d.tags&&d.tags[0])?'<span class="tag-chip">'+escHtml(d.tags[0])+'</span>':'';
-    return '<!DOCTYPE html>\n<html lang="en">\n<head>\n'+
-      '<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n<meta name="theme-color" content="#0d0d0d">\n'+
+    return '<!DOCTYPE html>\n<html lang="en-GB" data-base="../">\n<head>\n'+
+      '<meta charset="UTF-8">\n<meta name="viewport" content="width=device-width, initial-scale=1.0">\n<meta name="theme-color" content="#ffb91a">\n'+
       '<title>'+escHtml(d.title)+' — Monk Food</title>\n'+
       '<meta name="description" content="'+escAttr(d.description)+'">\n'+
       '<meta name="robots" content="index, follow">\n'+
@@ -318,19 +318,10 @@
       '<meta property="article:published_time" content="'+escAttr(d.dateISO)+'">\n'+
       '<meta name="twitter:card" content="summary_large_image">\n'+
       '<link rel="icon" href="../assets/logo.png">\n'+
-      '<link rel="preconnect" href="https://fonts.googleapis.com">\n'+
-      '<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">\n'+
-      '<link rel="stylesheet" href="../assets/styles.css?v=16">\n'+
+      '<link rel="stylesheet" href="../assets/site.css?v=1">\n'+
       '<script type="application/ld+json">'+JSON.stringify(ld)+'<\/script>\n'+
-      '</head>\n<body>\n'+
-      '<header class="site-header">\n  <div class="container nav">\n'+
-      '    <a href="../" class="brand"><img src="../assets/logo.png" alt="Monk Food logo"> Monk Food</a>\n'+
-      '    <ul class="nav-links">\n'+
-      '      <li><a href="../">Home</a></li>\n      <li class="has-dropdown"><span tabindex="0">Products <span class="caret">▾</span></span>\n        <ul class="dropdown">\n          <li><a href="../online-ordering">Online Ordering</a></li>\n          <li><a href="../epos-solutions">EPOS Solutions</a></li>\n          <li><a href="../qr-code-ordering">QR Code Ordering</a></li>\n        </ul>\n      </li>\n'+
-      '      <li><a href="../about">About</a></li>\n      <li><a href="./" class="active">Blog</a></li>\n'+
-      '      <li><a href="../contact">Contact</a></li>\n    </ul>\n'+
-      '    <div class="nav-cta"><a href="../contact" class="btn btn-ghost">Contact Sales</a><a href="../contact" class="btn btn-primary">Book a Demo</a></div>\n'+
-      '    <button class="menu-btn" aria-label="Menu">☰</button>\n  </div>\n</header>\n'+
+      '</head>\n<body class="doc" data-page="doc">\n'+
+      '<header id="hd" class="plain"><div class="wrap bar">\n <a class="logo" href="../" aria-label="Monk Food home">MONK<span>FOOD</span></a>\n <nav id="nav" aria-label="Main"><div class="dd" id="dd"><button id="ddb" aria-expanded="false" aria-controls="ddm">Products</button><div class="ddm" id="ddm"><a href="../epos-solutions">EPOS</a><a href="../kiosk">Kiosk</a><a href="../kitchen-display">Kitchen display</a><a href="../online-ordering">Online ordering</a><a href="../qr-code-ordering">QR ordering</a></div></div><a href="../dashboard">Dashboard</a><a href="../integrations">Integrations</a><a href="../pricing">Pricing</a><a href="../how-we-work">How we work</a></nav>\n <a class="btn k" href="../contact">Book a demo</a>\n <button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>\n</div></header>\n'+
       '<main><article class="container post-wrap" style="padding-top:40px;padding-bottom:20px">\n'+
       '  <a href="./" class="back-link">← All posts</a>\n'+
       '  '+tagChip+'\n  <h1 style="font-size:clamp(2rem,4vw,3rem)">'+escHtml(d.title)+'</h1>\n'+
@@ -340,16 +331,10 @@
       '</article>\n'+
       '<section style="padding-top:20px"><div class="container"><div class="cta-band">'+
       '<h2>Want this working in your venue?</h2><p>Monk Food gives you the ordering tech and drives the sales. Talk to our team.</p>'+
-      '<a href="../contact" class="btn btn-light">Contact Sales →</a></div></div></section>\n'+
+      '<a href="../contact" class="btn btn-light">Book a demo</a></div></div></section>\n'+
       '</main>\n'+
-      '<footer class="site-footer"><div class="container footer-grid">'+
-      '<div><a href="../" class="brand"><img src="../assets/logo.png" alt="Monk Food logo"> Monk Food</a>'+
-      '<p class="about">Your long-term hospitality tech partner — ordering, EPOS, payments and the marketing to bring you sales.</p></div>'+
-      '<div><h4>Product</h4><ul><li><a href="../online-ordering">Online Ordering</a></li><li><a href="../epos-solutions">EPOS Solutions</a></li><li><a href="../qr-code-ordering">QR Code Ordering</a></li></ul></div>'+
-      '<div><h4>Company</h4><ul><li><a href="../about">About Us</a></li><li><a href="./">Blog</a></li><li><a href="../contact">Contact</a></li></ul></div>'+
-      '<div><h4>Get in touch</h4><ul><li><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a></li><li><a href="tel:07767935049">📞 07767 935049</a></li><li><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener" class="social-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg> @monk_food_</a></li><li style="line-height:1.5">📍 Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, Scotland, G3 7RH</li></ul></div>'+
-      '</div><div class="container footer-bottom"><span>© 2026 Monk Food. All rights reserved. · <a href="../privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></span><span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">JP Nadar LTD</a></span></div></footer>\n'+
-      '<script src="../assets/main.js?v=3"><\/script>\n</body>\n</html>\n';
+      '<footer><div class="wrap foot"><div><a class="logo" href="../">MONK<span>FOOD</span></a></div><div><a href="../epos-solutions">EPOS</a><a href="../kiosk">Kiosk</a><a href="../kitchen-display">Kitchen display</a><a href="../online-ordering">Online ordering</a><a href="../qr-code-ordering">QR ordering</a></div><div><a href="../dashboard">Dashboard</a><a href="../integrations">Integrations</a><a href="../pricing">Pricing</a><a href="../how-we-work">How we work</a><a href="../blog/">Blog</a><a href="../contact">Book a demo</a></div><div><a href="tel:07767935049">07767 935049</a><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener">Instagram @monk_food_</a><span>Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, G3 7RH</span><a href="../privacy">Privacy policy</a><span>© 2026 Monk Food</span><span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="text-decoration:underline">JP Nadar LTD</a></span></div></div></footer>\n'+
+      '<script src="../assets/site.js?v=1"><\/script>\n</body>\n</html>\n';
   }
 
   async function publish(){

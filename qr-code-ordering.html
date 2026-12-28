@@ -1,171 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB" data-base="">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0d0d0d">
-<title>QR Code Ordering — Monk Food</title>
-<meta name="description" content="QR code ordering: guests scan, order and pay from their table — no app. Monk Food sets it up around your menu and floor, and stays on to support you. Faster service, bigger baskets.">
+<meta name="theme-color" content="#ffb91a">
+<title>QR code ordering for restaurants and bars | Monk Food</title>
+<meta name="description" content="Guests scan the code on the table, order and pay on their phone. No app needed, and the kitchen gets the table number.">
 <link rel="canonical" href="https://monkfood.co.uk/qr-code-ordering">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Monk Food">
+<meta property="og:title" content="QR code ordering for restaurants and bars | Monk Food">
+<meta property="og:description" content="Guests scan the code on the table, order and pay on their phone. No app needed, and the kitchen gets the table number.">
+<meta property="og:url" content="https://monkfood.co.uk/qr-code-ordering">
+<meta property="og:image" content="https://monkfood.co.uk/assets/img/web/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Home","item":"https://monkfood.co.uk/"},
-{"@type":"ListItem","position":2,"name":"QR Code Ordering","item":"https://monkfood.co.uk/qr-code-ordering"}]}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Service","serviceType":"QR Code Ordering","name":"QR Code Ordering","provider":{"@type":"Organization","name":"Monk Food","url":"https://monkfood.co.uk/"},"areaServed":"GB","description":"Guests scan a QR code at the table, order and pay from their phone, and the order fires straight to the kitchen — faster service and bigger baskets.","url":"https://monkfood.co.uk/qr-code-ordering"}
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=16">
+<link rel="preload" href="assets/fonts/rethink-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://monkfood.co.uk/"},{"@type":"ListItem","position":2,"name":"QR ordering","item":"https://monkfood.co.uk/qr-code-ordering"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","serviceType":"QR ordering","name":"QR ordering","provider":{"@type":"Organization","name":"Monk Food","url":"https://monkfood.co.uk/"},"areaServed":"GB","description":"Guests scan the code on the table, order and pay on their phone. No app needed, and the kitchen gets the table number.","url":"https://monkfood.co.uk/qr-code-ordering"}</script>
 </head>
-<body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a href="./" class="brand"><img src="assets/logo.png" alt="Monk Food logo"> Monk Food</a>
-    <ul class="nav-links">
-      <li><a href="./">Home</a></li>
-      <li class="has-dropdown"><span tabindex="0">Products <span class="caret">▾</span></span>
-        <ul class="dropdown">
-          <li><a href="online-ordering">Online Ordering</a></li>
-          <li><a href="epos-solutions">EPOS Solutions</a></li>
-          <li><a href="qr-code-ordering">QR Code Ordering</a></li>
-        </ul>
-      </li>
-      <li><a href="about">About</a></li>
-      <li><a href="blog/">Blog</a></li>
-      <li><a href="contact">Contact</a></li>
-    </ul>
-    <div class="nav-cta">
-      <a href="contact" class="btn btn-ghost">Contact Sales</a>
-      <a href="contact" class="btn btn-primary">Book a Demo</a>
-    </div>
-    <button class="menu-btn" aria-label="Menu">☰</button>
-  </div>
-</header>
-
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">QR Code Ordering</span>
-    <h1>Turn every table into a checkout</h1>
-    <p class="lead">Guests scan, order and pay from their seats without downloading an app. We set it up around your menu and floor plan, then stay on to fine-tune it — so you serve more covers with the same team.</p>
-  </div>
-</section>
-
-<!-- Stats -->
-<section style="padding:48px 0 0">
-  <div class="container">
-    <div class="grid grid-3" style="gap:20px;text-align:center">
-      <div class="card" style="padding:26px"><div style="font-family:var(--display);font-size:2.6rem;font-weight:700;letter-spacing:-.03em">+30%</div><div style="color:var(--muted);font-size:.95rem;margin-top:4px">Higher average spend</div></div>
-      <div class="card" style="padding:26px"><div style="font-family:var(--display);font-size:2.6rem;font-weight:700;letter-spacing:-.03em">0</div><div style="color:var(--muted);font-size:.95rem;margin-top:4px">App downloads needed</div></div>
-      <div class="card" style="padding:26px"><div style="font-family:var(--display);font-size:2.6rem;font-weight:700;letter-spacing:-.03em">2×</div><div style="color:var(--muted);font-size:.95rem;margin-top:4px">Faster table turnover</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- How it works -->
-<section>
-  <div class="container center">
-    <span class="eyebrow">How it works</span>
-    <h2>From scan to table in four easy steps</h2>
-  </div>
-  <div class="container grid grid-2" style="margin-top:44px">
-    <div class="card"><div style="width:42px;height:42px;border-radius:50%;background:var(--black);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center;margin-bottom:16px">1</div><h3>Scan the QR code</h3><p>The guest scans the code on their table — your menu opens instantly in their browser, no app to download.</p></div>
-    <div class="card"><div style="width:42px;height:42px;border-radius:50%;background:var(--black);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center;margin-bottom:16px">2</div><h3>Order &amp; pay</h3><p>They browse the menu, add items and pay securely from their seat — or start a running tab.</p></div>
-    <div class="card"><div style="width:42px;height:42px;border-radius:50%;background:var(--black);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center;margin-bottom:16px">3</div><h3>Receipt hits the kitchen</h3><p>The order prints or appears on the kitchen screen with the table number attached — ready to prepare.</p></div>
-    <div class="card"><div style="width:42px;height:42px;border-radius:50%;background:var(--black);color:#fff;font-family:var(--display);font-weight:700;display:grid;place-items:center;margin-bottom:16px">4</div><h3>Food to the table</h3><p>Your team plates it and runs it straight to the guest — no queues, no missed or wrong orders.</p></div>
-  </div>
-</section>
-
-<section>
-  <div class="container split">
-    <div>
-      <h2>Faster service, bigger baskets</h2>
-      <p class="lead" style="margin-bottom:22px">When customers can order another round of drinks instantly, they do. Average order values jump significantly with QR ordering.</p>
-      <ul style="list-style:none">
-        <li style="padding-left:26px;position:relative;margin-bottom:10px"><span style="position:absolute;left:0;color:var(--black);font-weight:700">✓</span> Frictionless browser ordering (No app required)</li>
-        <li style="padding-left:26px;position:relative;margin-bottom:10px"><span style="position:absolute;left:0;color:var(--black);font-weight:700">✓</span> Intelligent upsells and modifiers</li>
-        <li style="padding-left:26px;position:relative;margin-bottom:10px"><span style="position:absolute;left:0;color:var(--black);font-weight:700">✓</span> Table-specific routing to the kitchen/bar</li>
-        <li style="padding-left:26px;position:relative;margin-bottom:10px"><span style="position:absolute;left:0;color:var(--black);font-weight:700">✓</span> Let customers open a tab or pay immediately</li>
-      </ul>
-    </div>
-    <div class="hero-photo" style="background-image:url('assets/img/svc-qr.jpg?v=3?v=3');aspect-ratio:4/3">
-    </div>
-  </div>
-</section>
-
-<section class="section-cream">
-  <div class="container center">
-    <h2>Reduce staff pressure</h2>
-    <p class="lead">Free up your front-of-house team to focus on hospitality and delivering food, rather than running back and forth to take orders and payments.</p>
-  </div>
-</section>
-
-<!-- Why it wins -->
-<section>
-  <div class="container center">
-    <span class="eyebrow">Why guests &amp; owners love it</span>
-    <h2>Every table becomes a checkout</h2>
-  </div>
-  <div class="container grid grid-3" style="margin-top:44px">
-    <div class="card"><div class="ico">📲</div><h3>Scan and go</h3><p>Guests order in their browser in seconds — no app, no queue, no waving for a server. Just tap and eat.</p></div>
-    <div class="card"><div class="ico">🍟</div><h3>Bigger baskets, automatically</h3><p>Smart upsells nudge every order — an extra side, a dip, one more round — lifting spend without hard selling.</p></div>
-    <div class="card"><div class="ico">🙌</div><h3>A happier team</h3><p>Staff spend time running food and looking after guests, not dashing back and forth to take orders and payments.</p></div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section class="section-dark">
-  <div class="container">
-    <div class="cta-band">
-      <h2>Let's set up QR ordering for you</h2>
-      <p>Tell us about your menu and floor plan, and we'll build it, get you live, and stay on to fine-tune it.</p>
-      <a href="contact" class="btn btn-light">Book a free consultation →</a>
-    </div>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container footer-grid">
-    <div>
-      <a href="./" class="brand"><img src="assets/logo.png" alt="Monk Food logo"> Monk Food</a>
-      <p class="about">Your long-term hospitality tech partner — ordering, EPOS, payments and the marketing to bring you sales. For restaurants, takeaways and bars.</p>
-    </div>
-    <div>
-      <h4>Product</h4>
-      <ul>
-        <li><a href="online-ordering">Online Ordering</a></li>
-        <li><a href="epos-solutions">EPOS Solutions</a></li>
-        <li><a href="qr-code-ordering">QR Code Ordering</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Company</h4>
-      <ul>
-        <li><a href="about">About Us</a></li>
-        <li><a href="blog/">Blog</a></li>
-        <li><a href="contact">Contact</a></li>
-        <li><a href="contact">Book a Demo</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Get in touch</h4>
-      <ul>
-        <li><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a></li>
-        <li><a href="tel:07767935049">📞 07767 935049</a></li><li><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener" class="social-link"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg> @monk_food_</a></li>
-        <li style="line-height:1.5">📍 Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, Scotland, G3 7RH</li>
-        <li><a href="contact">Request a callback</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="container footer-bottom">
-    <span>© 2026 Monk Food. All rights reserved. · <a href="privacy" style="color:inherit;text-decoration:underline">Privacy Policy</a></span>
-    <span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">JP Nadar LTD</a></span>
-  </div>
-</footer>
-
-<script src="assets/main.js?v=3"></script>
+<body data-page="qr-ordering">
+<header id="hd" class="plain"><div class="wrap bar">
+ <a class="logo" href="./" aria-label="Monk Food home">MONK<span>FOOD</span></a>
+ <nav id="nav" aria-label="Main"><div class="dd" id="dd"><button id="ddb" aria-expanded="false" aria-controls="ddm">Products</button><div class="ddm" id="ddm"><a href="epos-solutions">EPOS</a><a href="kiosk">Kiosk</a><a href="kitchen-display">Kitchen display</a><a href="online-ordering">Online ordering</a><a href="qr-code-ordering" aria-current="page">QR ordering</a></div></div><a href="dashboard">Dashboard</a><a href="integrations">Integrations</a><a href="pricing">Pricing</a><a href="how-we-work">How we work</a></nav>
+ <a class="btn k" href="contact">Book a demo</a>
+ <button class="burger" id="bg" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+</div></header>
+<main id="top">
+<section class="first"><div class="wrap two flip">
+ <div><h1>Another round, without the wave</h1><p class="lede mute">Guests scan the code on the table and your menu opens in their browser. No app. They order, the kitchen gets it with the table number, and they pay when they’re ready.</p><div class="cta"><a class="btn k" href="contact">Book a demo</a></div></div>
+ <div class="pstage" style="--b:#1b6b45"><div class="phone"><div class="ps qr" id="qr"></div></div></div>
+</div></section>
+<section class="grey"><div class="wrap"><h2>Scan to table in four steps</h2>
+ <ol class="four"><li><b>1</b><h3>Scan</h3><p>The guest scans the code on the table.</p></li><li><b>2</b><h3>Order</h3><p>They choose from your menu on their phone.</p></li><li><b>3</b><h3>Kitchen</h3><p>The ticket comes through with the table number.</p></li><li><b>4</b><h3>Serve</h3><p>Your team brings the food over.</p></li></ol>
+</div></section>
+<section><div class="wrap two flip rev"><div><h2>Handy in a busy bar</h2><p class="lede mute">Tables can keep ordering while your team pours. Open a tab, add to it all evening, settle up once.</p></div><div class="photo ph43 p-bar" role="img" aria-label="Bar with stools"></div></div></section>
+<section class="end"><div class="wrap"><h2>See it running on your menu</h2><p class="lede">Book a demo and we’ll show you the parts that fit, with your own dishes on screen.</p><div class="cta"><a class="btn k" href="contact">Book a demo</a><a class="btn o" href="tel:07767935049">Call 07767 935049</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><a class="logo" href="./">MONK<span>FOOD</span></a></div><div><a href="epos-solutions">EPOS</a><a href="kiosk">Kiosk</a><a href="kitchen-display">Kitchen display</a><a href="online-ordering">Online ordering</a><a href="qr-code-ordering">QR ordering</a></div><div><a href="dashboard">Dashboard</a><a href="integrations">Integrations</a><a href="pricing">Pricing</a><a href="how-we-work">How we work</a><a href="blog/">Blog</a><a href="contact">Book a demo</a></div><div><a href="tel:07767935049">07767 935049</a><a href="mailto:monkfoodanalystic@gmail.com">monkfoodanalystic@gmail.com</a><a href="https://instagram.com/monk_food_" target="_blank" rel="noopener">Instagram @monk_food_</a><span>Office 9500ee, 3 Fitzroy Place, Area 1/1 Fitzroy Place, Sauchiehall Street, Glasgow, G3 7RH</span><a href="privacy">Privacy policy</a><span>© 2026 Monk Food</span><span>Product by <a href="https://jpnadar.co.uk" target="_blank" rel="noopener" style="text-decoration:underline">JP Nadar LTD</a></span></div></div></footer>
+<script src="assets/site.js?v=1"></script>
 </body>
 </html>
